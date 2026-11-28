@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudySettingsApp</string>
+    <string name="title_lesson">Educational Lesson</string>
+    <string name="lesson_content">SharedPreferences stores small key-value settings locally so learners keep their preferred language and text size across app restarts.</string>
+    <string name="select_lang">Select Language:</string>
+    <string name="select_size">Select Text Size:</string>
+    <string name="size_small">Small</string>
+    <string name="size_medium">Medium</string>
+    <string name="size_large">Large</string>
+    <string name="btn_save">Save Settings</string>
+</resources>

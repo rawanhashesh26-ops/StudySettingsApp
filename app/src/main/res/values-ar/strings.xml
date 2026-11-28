@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudySettingsApp</string>
+    <string name="title_lesson">درس تعليمي</string>
+    <string name="lesson_content">تخزن SharedPreferences الإعدادات البسيطة على شكل مفتاح وقيمة محلياً ليحتفظ المتعلم باللغة وحجم الخط المفضلين عند إعادة تشغيل التطبيق.</string>
+    <string name="select_lang">اختر اللغة:</string>
+    <string name="select_size">اختر حجم الخط:</string>
+    <string name="size_small">صغير</string>
+    <string name="size_medium">متوسط</string>
+    <string name="size_large">كبير</string>
+    <string name="btn_save">حفظ الإعدادات</string>
+</resources>
